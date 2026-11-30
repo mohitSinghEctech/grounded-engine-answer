@@ -5631,7 +5631,7 @@ shell leaves it alone. This is the only step that touches a secret, and it is
 independent of the image.</p>
 <div class="code"><pre><code>aws ssm put-parameter --name /gae/prod/llm-api-key \
   --type SecureString --overwrite --region ap-south-1 \
-  --value 'sk-proj-...'</code></pre></div>
+  --value '<your-api-key>'</code></pre></div>
 
 <p><strong>5. Register a new task definition revision</strong> from the JSON
 kept in the repository, so the deployment is versioned alongside the code
